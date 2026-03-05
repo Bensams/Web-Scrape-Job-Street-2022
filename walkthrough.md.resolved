@@ -1,0 +1,53 @@
+# Philippine IT Job Market Trend Analysis — Walkthrough
+
+## What Was Built
+
+A self-contained Python script ([jobstreet_scraper_2022.py](file:///d:/Projects/Web_Scraping_Job_Street_2022/jobstreet_scraper_2022.py)) covering all five required sections for an academic web-scraping simulation project.
+
+| Section | Summary |
+|---|---|
+| **A. Ethical Scraping** | `requests` + `BeautifulSoup` demo with user-agent header, `robots.txt` check, and polite `time.sleep` delay |
+| **B. Dataset Generation** | 120 synthetic listings modeled on real PH IT hiring patterns (20 job titles, 25 companies, 12 locations) |
+| **C. Data Cleaning** | Duplicate/missing removal, location standardisation, skill normalisation |
+| **D. Data Analysis** | Top 10 titles, Top 10 skills, location distribution, monthly trend, work-arrangement breakdown |
+| **E. Visualizations** | 4 separate Matplotlib charts saved as PNG (no subplots, no seaborn) |
+
+## Outputs
+
+| File | Size |
+|---|---|
+| [jobstreet_ph_2022_cleaned.csv](file:///d:/Projects/Web_Scraping_Job_Street_2022/jobstreet_ph_2022_cleaned.csv) | 120 rows × 8 columns |
+| [chart_top_job_titles.png](file:///d:/Projects/Web_Scraping_Job_Street_2022/chart_top_job_titles.png) | ~80 KB |
+| [chart_top_skills.png](file:///d:/Projects/Web_Scraping_Job_Street_2022/chart_top_skills.png) | ~49 KB |
+| [chart_location_distribution.png](file:///d:/Projects/Web_Scraping_Job_Street_2022/chart_location_distribution.png) | ~105 KB |
+| [chart_monthly_trend.png](file:///d:/Projects/Web_Scraping_Job_Street_2022/chart_monthly_trend.png) | ~82 KB |
+
+## Generated Charts
+
+````carousel
+![Top 10 IT Job Titles](C:/Users/bened/.gemini/antigravity/brain/6d94f475-a6d2-4ea9-abdb-4dbca9c879c8/chart_top_job_titles.png)
+<!-- slide -->
+![Top 10 Required Skills](C:/Users/bened/.gemini/antigravity/brain/6d94f475-a6d2-4ea9-abdb-4dbca9c879c8/chart_top_skills.png)
+<!-- slide -->
+![Job Location Distribution](C:/Users/bened/.gemini/antigravity/brain/6d94f475-a6d2-4ea9-abdb-4dbca9c879c8/chart_location_distribution.png)
+<!-- slide -->
+![Monthly Job Posting Trend](C:/Users/bened/.gemini/antigravity/brain/6d94f475-a6d2-4ea9-abdb-4dbca9c879c8/chart_monthly_trend.png)
+````
+
+## Verification
+
+- ✅ Script ran end-to-end with **exit code 0**
+- ✅ Cleaned CSV contains **120 rows** (≥ 100 required)
+- ✅ All **4 PNG charts** generated successfully
+- ✅ All **5 analyses** printed to console
+- ✅ Uses only `matplotlib` (no seaborn, no subplots)
+- ✅ Each chart is a separate figure
+- ✅ No hardcoded colors
+
+## How to Run
+
+```powershell
+pip install beautifulsoup4 requests pandas matplotlib
+cd d:\Projects\Web_Scraping_Job_Street_2022
+python jobstreet_scraper_2022.py
+```
